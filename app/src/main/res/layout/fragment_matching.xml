@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:padding="16dp">
+
+    <ListView
+        android:id="@+id/listOrgans"
+        android:layout_width="161dp"
+        android:layout_height="525dp"
+        android:layout_marginTop="116dp"
+        android:dividerHeight="12dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ListView
+        android:id="@+id/listFunctions"
+        android:layout_width="189dp"
+        android:layout_height="515dp"
+        android:layout_marginStart="172dp"
+        android:layout_marginTop="116dp"
+        android:dividerHeight="12dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>
